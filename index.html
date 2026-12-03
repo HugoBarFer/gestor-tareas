@@ -9,14 +9,17 @@
   <body>
 
       <h1 id="titulo" class="titulo">Gestor de tareas</h1>
-      <button id="btn-tema" type="button">Modo oscuro</button>
-      <div id="app"></div>
+      <button id="btn-tema" type="button">🌙 Modo oscuro</button>
+      <div id="app">
+        <button id="btn-limpiar" type="button">🧹 Borrar completadas</button>
+      </div>
       <p id="resumen"></p>
 
       <form id="form-tarea">
           <input type="text" id="input-tarea" placeholder="¿Qué necesitas hacer?" autocomplete="off">
           <button type="submit">Añadir</button>
       </form>
+      <p id="error-form"></p>
       <ul id="lista"></ul>
 
     <script type="module" src="/src/main.js"></script>

@@ -22,3 +22,14 @@ li.completada span {
   text-decoration: line-through;
   opacity: 0.6;
 }
+
+#error-form {
+  margin: 0.5rem 0 0;
+  min-height: 1.2em;
+  color: #c0392b;
+  font-size: 0.85rem;
+}
+
+body.oscuro #error-form {
+  color: #ff8a80;
+}
