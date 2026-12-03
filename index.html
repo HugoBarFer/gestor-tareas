@@ -7,10 +7,18 @@
     <title>gestor-tareas</title>
   </head>
   <body>
-      <h1></h1>
+
+      <h1 id="titulo" class="titulo">Gestor de tareas</h1>
+      <button id="btn-tema" type="button">Modo oscuro</button>
       <div id="app"></div>
       <p id="resumen"></p>
+
+      <form id="form-tarea">
+          <input type="text" id="input-tarea" placeholder="¿Qué necesitas hacer?" autocomplete="off">
+          <button type="submit">Añadir</button>
+      </form>
       <ul id="lista"></ul>
+
     <script type="module" src="/src/main.js"></script>
   </body>
 </html>
